@@ -1,4 +1,4 @@
-# LLMDemo — Same prompt. Smarter routing.
+# LLM Router Demo — Same prompt. Smarter routing.
 
 A small Next.js app that compares a premium LLM against Automated LLM Routing (Used Orca Router), side-by-side, on the same prompt — and projects what you'd save at scale.
 
@@ -25,7 +25,7 @@ A small Next.js app that compares a premium LLM against Automated LLM Routing (U
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR-USER/llm-router-demo.git
+git clone https://github.com/robinjose911/llm-router-demo.git
 cd llm-router-demo
 npm install
 

@@ -44,7 +44,7 @@ export function ResultCard({
                 ? "bg-blue-light text-blue"
                 : "bg-gray-100 text-gray-700")
             }
-            title={showResolvedBadge ? "Model picked by OrcaRouter Auto" : "Model called"}
+            title={showResolvedBadge ? "Model picked by LLM Router Auto" : "Model called"}
           >
             {result.resolvedModel}
           </span>

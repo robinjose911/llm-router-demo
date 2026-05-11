@@ -7,11 +7,11 @@ export function Header() {
             LLMDemo
           </span>
           <span className="hidden sm:inline font-sans text-sm text-gray-500">
-            an OrcaRouter showcase
+            LLM Router Demo
           </span>
         </a>
         <a
-          href="https://github.com/"
+          href="https://github.com/robinjose911/llm-router-demo"
           target="_blank"
           rel="noreferrer noopener"
           className="font-sans font-semibold text-sm text-gray-700 hover:text-blue transition-colors"

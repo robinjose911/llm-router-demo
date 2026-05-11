@@ -12,11 +12,8 @@ export function Hero() {
         style={{ animationDelay: "1.5s" }}
       />
 
-      <div className="relative mx-auto max-w-[1280px] px-6 py-16 sm:py-20 lg:py-24">
-        <span className="eyebrow !bg-white/10 !text-cyan-bright">
-          OrcaRouter showcase
-        </span>
-        <h1 className="mt-5 font-display font-extrabold tracking-tight text-white text-4xl sm:text-5xl lg:text-6xl leading-[1.05]">
+      <div className="relative mx-auto max-w-[1280px] px-6 py-12 sm:py-16">
+        <h1 className="font-display font-extrabold tracking-tight text-white text-4xl sm:text-5xl lg:text-6xl leading-[1.05]">
           Same prompt.{" "}
           <span
             className="bg-clip-text text-transparent"
@@ -28,9 +25,7 @@ export function Hero() {
           </span>
         </h1>
         <p className="mt-5 max-w-2xl font-sans text-lg text-white/85 leading-relaxed">
-          Run any prompt against a premium model and OrcaRouter Auto side-by-side.
-          See what the router picks, what each call costs, and what you'd save at
-          scale.
+          Run any prompt against a premium model and an LLM Router Auto side-by-side.
         </p>
       </div>
     </section>

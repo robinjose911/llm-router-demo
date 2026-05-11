@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "LLMDemo — Same prompt. Smarter routing.",
+  title: "LLM Router Demo — Same prompt. Smarter routing.",
   description:
-    "Run any prompt against a premium model and OrcaRouter Auto side-by-side. See what the router picks, what it costs, and how it scales.",
+    "Run any prompt against a premium model and an LLM Router Auto side-by-side. See what the router picks, what it costs, and how it scales.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

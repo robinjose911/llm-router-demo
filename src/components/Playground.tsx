@@ -58,8 +58,8 @@ export function Playground() {
             </h2>
             <p className="mt-3 max-w-2xl font-sans text-gray-700 leading-relaxed">
               Edit the prompt, pick a premium baseline, hit Execute. Both calls
-              fire in parallel through OrcaRouter — the Auto run lets the router
-              pick the cheapest live model that can handle it.
+              fire in parallel through the LLM Router — the Auto run lets the
+              router pick the cheapest live model that can handle it.
             </p>
           </div>
 
@@ -100,14 +100,14 @@ export function Playground() {
             </div>
             <div>
               <label className="label" htmlFor="router">
-                OrcaRouter
+                LLM Router
               </label>
               <select
                 id="router"
                 className="select"
                 value="auto"
                 disabled
-                aria-label="OrcaRouter Auto (locked)"
+                aria-label="LLM Router Auto (locked)"
               >
                 <option value="auto">Auto · cheapest live model</option>
               </select>
@@ -131,7 +131,7 @@ export function Playground() {
               error={baselineError}
             />
             <ResultCard
-              title="OrcaRouter Auto"
+              title="LLM Router Auto"
               subtitle="What the router picks for this prompt."
               state={autoState}
               result={autoResult}

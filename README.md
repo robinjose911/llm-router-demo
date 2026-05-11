@@ -1,8 +1,8 @@
 # LLMDemo — Same prompt. Smarter routing.
 
-A small Next.js app that compares a premium LLM against [OrcaRouter](https://orcarouter.ai) Auto, side-by-side, on the same prompt — and projects what you'd save at scale.
+A small Next.js app that compares a premium LLM against Automated LLM Routing (Used Orca Router), side-by-side, on the same prompt — and projects what you'd save at scale.
 
-> Built as a public showcase of OrcaRouter's auto-routing. Both calls flow through OrcaRouter, so you only need one API key.
+> Built as a public showcase of auto-routing API cost savings. Both calls flow through OrcaRouter, so you only need one API key.
 
 ---
 
@@ -10,7 +10,7 @@ A small Next.js app that compares a premium LLM against [OrcaRouter](https://orc
 
 1. **Prompt input** — paste any prompt (defaults to a meeting-summarization task).
 2. **Two parallel runs**:
-   - **Premium baseline** — pick from GPT-5 · Claude Opus 4.7 · Gemini 3 Pro.
+   - **Premium baseline** — pick from GPT-5 · Claude Opus 4.7 · Gemini 3 Pro. You can easily extend code to add more.  
    - **OrcaRouter Auto** — model `orcarouter/auto`, the router picks the cheapest live model that can handle the request.
 3. **Side-by-side result cards** show the response, the model that actually ran (auto's resolved model is surfaced from the `X-Orca-Resolved-Model` response header), token counts, latency, and per-call cost.
 4. **Savings simulator** — log-scale slider from 1k → 10M requests/month projects monthly cost for both setups and the savings between them.
@@ -71,7 +71,7 @@ src/
 
 ## Design system
 
-Styling follows the AIGist24 brand tokens — Sora for display, DM Sans for body, JetBrains Mono for numbers and model slugs, a single brand-blue (`#0057FF`) on light surfaces with one 135° hero gradient. Blue-tinted shadows throughout. No yellow CTA used here; the brand-blue Execute button is the single focal action.
+Styling follows the my companys (AIGist24 https://www.aigist24.com/ ) brand tokens — Sora for display, DM Sans for body, JetBrains Mono for numbers and model slugs, a single brand-blue (`#0057FF`) on light surfaces with one 135° hero gradient. Blue-tinted shadows throughout. No yellow CTA used here; the brand-blue Execute button is the single focal action.
 
 ## License
 

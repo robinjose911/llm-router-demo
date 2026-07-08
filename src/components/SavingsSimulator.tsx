@@ -61,7 +61,7 @@ export function SavingsSimulator({ baseline, auto, baselineLabel }: Props) {
               Projected savings at your scale
             </h2>
             <p className="mt-3 max-w-2xl font-sans text-gray-700 leading-relaxed">
-              Drag to estimate monthly volume. Math uses this prompt's token
+              Drag to estimate monthly volume. Math uses this prompt&apos;s token
               profile and the per-call cost we just observed for each run.
             </p>
           </div>
@@ -161,7 +161,7 @@ export function SavingsSimulator({ baseline, auto, baselineLabel }: Props) {
 
         {(baseline?.costEstimated || auto?.costEstimated) && (
           <p className="mt-6 font-sans text-xs text-gray-500">
-            ⓘ Some costs use estimated pricing (the resolved model isn't in our
+            ⓘ Some costs use estimated pricing (the resolved model isn&apos;t in our
             local price table). Update <code className="font-mono">src/lib/prices.ts</code> to
             improve accuracy.
           </p>

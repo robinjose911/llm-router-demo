@@ -1,5 +1,11 @@
 # LLM Router Demo — Same prompt. Smarter routing.
 
+[![CI](https://github.com/robinjose911/llm-router-demo/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Next.js 15](https://img.shields.io/badge/Next.js-15-black.svg)
+![React 19](https://img.shields.io/badge/React-19-61dafb.svg)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6.svg)
+
 A small Next.js app that compares a premium LLM against Automated LLM Routing (Used Orca Router), side-by-side, on the same prompt — and projects what you'd save at scale.
 
 > Built as a public showcase of auto-routing API cost savings. Both calls flow through OrcaRouter, so you only need one API key.
